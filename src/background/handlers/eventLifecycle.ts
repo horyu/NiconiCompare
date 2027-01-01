@@ -94,7 +94,7 @@ export async function handlePurgeEvent(eventId: number): Promise<boolean> {
       }
 
       const event = events.items[index]
-      if (!event || !event.disabled) {
+      if (!event?.disabled) {
         return { updates: {}, result: false }
       }
 
